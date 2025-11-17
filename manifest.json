@@ -1,6 +1,6 @@
 {
-  "name": "Collapsible Task Card",
-  "id": "1390230019037352503",
+  "name": "Acquisition Channels",
+  "id": "1390230019037352505",
   "api": "1.0.0",
   "main": "dist/code.js",
   "capabilities": [],
@@ -12,8 +12,6 @@
   "containsWidget": true,
   "widgetApi": "1.0.0",
   "networkAccess": {
-    "allowedDomains": [
-      "https://*.atlassian.net"
-    ]
+    "allowedDomains": []
   }
 }
